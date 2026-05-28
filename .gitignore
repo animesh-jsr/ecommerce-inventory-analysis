@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# MySQL workbench files
+*.mwb.bak
+*.mwb
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
